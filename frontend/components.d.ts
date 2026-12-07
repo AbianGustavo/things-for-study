@@ -44,7 +44,6 @@ declare module 'vue' {
     IEpInfoFilled: typeof import('~icons/ep/info-filled')['default']
     IEpLightning: typeof import('~icons/ep/lightning')['default']
     IEpMoon: typeof import('~icons/ep/moon')['default']
-    IEpReading: typeof import('~icons/ep/reading')['default']
     IEpRefresh: typeof import('~icons/ep/refresh')['default']
     IEpRefreshLeft: typeof import('~icons/ep/refresh-left')['default']
     IEpRefreshRight: typeof import('~icons/ep/refresh-right')['default']

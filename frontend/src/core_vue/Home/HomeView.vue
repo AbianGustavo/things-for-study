@@ -304,6 +304,10 @@ async function resetProgress() {
   margin-top: 24px;
 }
 
+.hero-actions:first-child {
+  margin-top: 0;
+}
+
 .hero-actions .el-button + .el-button {
   margin-left: 0;
 }
@@ -659,6 +663,14 @@ async function resetProgress() {
 
   .stat-value {
     font-size: 20px;
+  }
+
+  .stat-sub {
+    white-space: normal;
+  }
+
+  .stat:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
   }
 
   .panel {

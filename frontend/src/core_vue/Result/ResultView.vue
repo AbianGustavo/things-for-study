@@ -38,10 +38,10 @@
 
         <div class="chips">
           <span class="chip ok">
-            <IEpSuccessFilled /> {{ score.correct }} correctas
+            <IEpSuccessFilled /> {{ score.correct }} {{ score.correct === 1 ? 'correcta' : 'correctas' }}
           </span>
           <span class="chip ko">
-            <IEpCircleCloseFilled /> {{ score.wrong }} falladas
+            <IEpCircleCloseFilled /> {{ score.wrong }} {{ score.wrong === 1 ? 'fallada' : 'falladas' }}
           </span>
           <span class="chip">
             <IEpRemoveFilled /> {{ score.unanswered }} sin responder
@@ -53,7 +53,7 @@
             <template #icon>
               <IEpRefreshRight />
             </template>
-            Repasar {{ toReview.length }} {{ toReview.length === 1 ? 'fallo' : 'fallos' }}
+            Repasar {{ toReview.length }} {{ score.unanswered ? (toReview.length === 1 ? 'pendiente' : 'pendientes') : (toReview.length === 1 ? 'fallo' : 'fallos') }}
           </el-button>
           <el-button size="large" @click="retry(questions, session.config.mode)">
             <template #icon>
